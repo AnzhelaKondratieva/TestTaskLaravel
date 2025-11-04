@@ -10,6 +10,20 @@
             <div class="bg-white overflow-hidden shadow-sm sm:rounded-lg">
                 <div class="p-6 text-gray-900">
                     {{ __("You're logged in!") }}
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <a href="{{ route('admin.movies.index') }}" class="block">
+                            <div class="font-semibold mt-2">Фільми</div>
+                        </a>
+
+                        <a href="{{ route('admin.persons.index') }}" class="block">
+                            <div class="font-semibold mt-2">Персони</div>
+                        </a>
+
+                        <a href="{{ route('admin.tags.index') }}" class="block">
+                            <div class="font-semibold mt-2">Теги</div>
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
